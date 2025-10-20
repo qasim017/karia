@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom';
 const Header = () => {
   return (
     <>
-      <div className="flex items-center  bg-gray-200 h-[77px] shadow-md border-2 border-gray-300">
+      <div className="flex items-center  bg-gray-200 h-[77px] shadow-md border-2 border-gray-300 sticky">
         <div>
           <Link to="/" className="font-serif text-[40px] pl-5">
             KARIA
